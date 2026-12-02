@@ -1,0 +1,26 @@
+test_batch (test_pipeline.PipelineTests.test_batch) ... Database ready: test.db; input rows: 30
+[2026-12-01T18:49:31+00:00] Saved 30 predictions.
+ok
+test_new_input (test_pipeline.PipelineTests.test_new_input) ... Database ready: test.db; input rows: 30
+[2026-12-01T18:49:31+00:00] Saved 30 predictions.
+[2026-12-01T18:49:31+00:00] Saved 1 predictions.
+ok
+test_repeat_no_duplicates (test_pipeline.PipelineTests.test_repeat_no_duplicates) ... Database ready: test.db; input rows: 30
+[2026-12-01T18:49:31+00:00] Saved 30 predictions.
+No new input data.
+ok
+test_scheduler (test_pipeline.PipelineTests.test_scheduler) ... Database ready: test.db; input rows: 30
+Scheduler started; interval: 1 seconds.
+Batch run #1
+[2026-12-01T18:49:31+00:00] Saved 30 predictions.
+Batch run #2
+[2026-12-01T18:49:32+00:00] Saved 1 predictions.
+ok
+test_schema_and_seed (test_pipeline.PipelineTests.test_schema_and_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.149s
+
+OK
+Database ready: test.db; input rows: 30
+Database ready: test.db; input rows: 30
